@@ -1,0 +1,4 @@
+interface:
+  display_name: "录屏教程剪辑"
+  short_description: "Sync narration, screen clips, captions, masks, and final QA"
+  default_prompt: "Use $edit-screen-tutorial-video to turn my screen recordings and narration into a polished tutorial video."
